@@ -1,0 +1,6 @@
+{
+  "name": "AI Study Buddy",
+  "description": "Your Personal AI Learning Assistant — Learn Smarter. Study Better. Achieve More.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
